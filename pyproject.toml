@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sf-smartdelegate"
-version = "0.3.0"
+version = "0.3.1"
 description = "Delegate, don't hand over the keys. An agent never holds more than the human's role for the task: IAM for LLM agents."
 readme = "README.md"
 requires-python = ">=3.10"
