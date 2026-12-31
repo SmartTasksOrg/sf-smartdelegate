@@ -22,6 +22,8 @@ classifiers = [
 ]
 
 [project.urls]
+Funding = "https://smarttasks.cloud/open-source"
+"HITL merch" = "https://smarttasks.cloud/shop"
 Homepage = "https://smarttasks.cloud"
 Source = "https://github.com/SmartTasksOrg/sf-smartdelegate"
 Issues = "https://github.com/SmartTasksOrg/sf-smartdelegate/issues"
